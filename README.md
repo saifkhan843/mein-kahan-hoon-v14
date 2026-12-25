@@ -1,0 +1,1 @@
+# Mein Kahan Hoon (??? ???? ???)`n`nUrdu/Pashto location, nearby places and voice navigation app v14.`n`n## Run`n`n1. `pip install -r requirements.txt``n2. Configure `GEMINI_API_KEY` in Streamlit Secrets.`n3. `streamlit run app.py`
